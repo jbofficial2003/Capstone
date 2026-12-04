@@ -1,0 +1,45 @@
+{
+  "base_feature_columns": [
+    "FC1_Read_Input_Register",
+    "FC2_Read_Discrete_Value",
+    "FC3_Read_Holding_Register",
+    "FC4_Read_Coil",
+    "current_temperature",
+    "door_state",
+    "fridge_temperature",
+    "humidity",
+    "latitude",
+    "light_status",
+    "longitude",
+    "motion_status",
+    "pressure",
+    "sphone_signal",
+    "temp_condition",
+    "temperature",
+    "thermostat_status",
+    "time"
+  ],
+  "categorical_maps": {
+    "temp_condition": {
+      "high": 1,
+      "low": 2
+    },
+    "door_state": {
+      "__missing__": 1,
+      "closed": 2,
+      "open": 3
+    },
+    "sphone_signal": {
+      "0": 1,
+      "1": 2,
+      "__missing__": 3,
+      "false": 4,
+      "true": 5
+    },
+    "light_status": {
+      "off": 1,
+      "on": 2
+    }
+  },
+  "lag_steps": 0
+}

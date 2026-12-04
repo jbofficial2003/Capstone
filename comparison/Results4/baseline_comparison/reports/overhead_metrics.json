@@ -1,0 +1,59 @@
+{
+  "device": "cuda",
+  "representative_model": "fridge_latest_model.pt",
+  "input_size": 18,
+  "num_classes": 8,
+  "total_parameters": 117865,
+  "trainable_parameters": 117865,
+  "federated_parameter_count": 113577,
+  "federated_payload_bytes": 454308,
+  "federated_payload_mb": 0.4332618713378906,
+  "checkpoint_size_bytes": 486858,
+  "checkpoint_size_mb": 0.46430397033691406,
+  "clients_per_round": 7,
+  "num_rounds": 20,
+  "download_mb_per_round": 3.0328330993652344,
+  "upload_mb_per_round": 3.0328330993652344,
+  "bidirectional_mb_per_round": 6.065666198730469,
+  "estimated_total_communication_mb": 121.31332397460938,
+  "estimated_total_communication_gb": 0.11847004294395447,
+  "federated_training_seconds": 4884.984733700025,
+  "federated_training_minutes": 81.41641222833374,
+  "single_sample_latency_ms": 0.8873220000532456,
+  "single_sample_throughput_per_second": 1126.9865955538046,
+  "inference_by_batch": [
+    {
+      "batch_size": 1,
+      "mean_batch_latency_ms": 0.8873220000532456,
+      "mean_sample_latency_ms": 0.8873220000532456,
+      "throughput_samples_per_second": 1126.9865955538046,
+      "warmup_iterations": 20,
+      "timed_iterations": 100
+    },
+    {
+      "batch_size": 32,
+      "mean_batch_latency_ms": 0.9160449999035336,
+      "mean_sample_latency_ms": 0.028626406246985425,
+      "throughput_samples_per_second": 34932.78169016788,
+      "warmup_iterations": 20,
+      "timed_iterations": 100
+    },
+    {
+      "batch_size": 128,
+      "mean_batch_latency_ms": 0.878087000164669,
+      "mean_sample_latency_ms": 0.006860054688786477,
+      "throughput_samples_per_second": 145771.43264391337,
+      "warmup_iterations": 20,
+      "timed_iterations": 100
+    },
+    {
+      "batch_size": 512,
+      "mean_batch_latency_ms": 0.8952660000068136,
+      "mean_sample_latency_ms": 0.0017485664062633077,
+      "throughput_samples_per_second": 571897.0674593957,
+      "warmup_iterations": 20,
+      "timed_iterations": 100
+    }
+  ],
+  "communication_assumption": "Payload estimate: each client downloads and uploads one complete federated parameter vector per round; protocol and transport overhead are excluded."
+}

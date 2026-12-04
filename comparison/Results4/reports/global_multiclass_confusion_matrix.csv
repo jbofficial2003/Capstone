@@ -1,0 +1,9 @@
+,backdoor,ddos,injection,normal,password,ransomware,scanning,xss
+backdoor,5847,4,2633,18269,3927,0,0,5
+ddos,353,147,0,2990,2103,0,0,0
+injection,114,0,5146,766,0,0,0,0
+normal,9705,250,10818,293887,16314,21337,0,3022
+password,1405,25,0,9868,5565,0,0,0
+ransomware,0,0,0,337,25,990,0,395
+scanning,128,0,0,348,31,0,0,0
+xss,0,0,0,198,0,55,0,432
